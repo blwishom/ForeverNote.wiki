@@ -13,7 +13,7 @@
 * As a logged in user I want to be able to create a note so that I can have a place to store information to refer back to.
 * As a logged in user I want to be able to read a note that I've created so that I can remember certain things.
 * As a logged in user I want to be able to be able to update/edit a note so that I can make appropriate adjustments if necessary.
-*As a logged in user I want to be able to delete a note so that I can get rid of notes that I no longer need.
+* As a logged in user I want to be able to delete a note so that I can get rid of notes that I no longer need.
 
 ## Notebooks
 * As a logged in user I want to be able to create a notebook so that I can organize my notes.

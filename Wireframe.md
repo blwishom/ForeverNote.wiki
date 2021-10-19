@@ -1,1 +1,1 @@
-https://ibb.co/GRz9wQ6
+<a href="https://ibb.co/GRz9wQ6"><img src="https://i.ibb.co/7KsQctf/Screenshot-39.png" alt="Screenshot-39" border="0"></a>

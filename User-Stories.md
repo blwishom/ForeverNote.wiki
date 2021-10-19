@@ -1,12 +1,12 @@
 # Users
 
-### Sign Up
+#### Sign Up
 * As an unauthorized I want to be able to sign up to become an authorized user so I can have full access to the applications features.
 
-### Log In
+#### Log In
 * As an authorized user I want to be able to log in to my account so that I can access my notes/information I've provided in the application.
 
-### Log Out
+#### Log Out
 * As an authorized user I want to be able to log out of my account so that my notes/information is not accessible to anyone unless I am logged in.
 
 ## Notes

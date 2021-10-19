@@ -21,5 +21,5 @@
 * As a logged in user I want to be able to update/edit a notebook so that I can make appropriate adjustments if necessary.
 * As a logged in user I want to be able to be able to delete a notebook so that I can get rid of notebooks that I no longer need.
 
-# Search
+## Search
 * As a logged in user I want to be able to search for notes so that I can access a note quicker and easier.

@@ -7,7 +7,7 @@
 * Forever Note is a clone of Evernote. Forever Note allows a user to create notes (5-1000 characters) and notebooks to store the notes in. Forever Note utilizes the languages of React (front-end and UI) as well as Python, Flask, and PostgreSQL (back-end).
 
 ## In Action
-
+![](file:///C:/Users/blwis/Pictures/Screenshots/Screenshot%20(74).png)
 
 ## How to run Forever Note locally
 * clone the github repo
